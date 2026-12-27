@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F7F3EA">
-<meta name="description" content="여덟 글자를 풀어 읽고(解讀), 낀 액운을 비워 냅니다(解毒). 겁주지 않고 줄과 결만 짚는 사주해독실 공수서">
+<meta name="description" content="10대째 사람의 그릇과 때를 읽는 비법만 공부한 사주해독실. 최만석 선생의 한지 사주 공수서">
 <title>사주해독실 · 사주 공수서</title>
 
 <!-- 외부 폰트: 온라인일 때 Noto Serif KR + Pretendard, 오프라인이면 시스템 폰트로 자동 폴백 -->
@@ -190,6 +190,94 @@ img,svg{display:block;}
   line-height:1.3;
 }
 .trust-line li b{color:var(--red);font-weight:700;}
+
+/* ============================================================
+   최만석 선생 (세피아 A안 페르소나 카드)
+   ============================================================ */
+.master-card{
+  margin:18px 0 2px;
+  display:flex;gap:13px;align-items:center;
+  background:linear-gradient(155deg,#FAF5EB 0%, #F1E8D7 100%);
+  border:1px solid #CFC0A6;
+  border-radius:var(--radius);
+  padding:12px 13px;
+  box-shadow:0 1px 0 rgba(255,255,255,.65) inset, var(--shadow-card);
+  position:relative;
+}
+.master-portrait{
+  flex:none;
+  width:70px;height:86px;
+  border-radius:3px;
+  overflow:hidden;
+  border:1.5px solid #B6A182;
+  background:#2E261E;
+  box-shadow:0 4px 10px -5px rgba(31,29,26,.55);
+}
+.master-portrait img{
+  width:100%;height:100%;
+  object-fit:cover;
+  object-position:center 18%;
+  filter:contrast(1.03) saturate(.95);
+}
+.master-body{min-width:0;flex:1;}
+.master-head{display:flex;align-items:center;gap:6px;margin:0 0 3px;flex-wrap:wrap;}
+.master-name{
+  font-family:var(--serif);
+  font-weight:800;font-size:15.5px;line-height:1.25;
+  color:var(--ink);letter-spacing:-.015em;
+}
+.master-badge{
+  font-size:9.5px;font-weight:700;letter-spacing:.04em;
+  color:var(--gold-deep);
+  background:rgba(253,251,246,.75);
+  border:1px solid #CDBB99;
+  border-radius:2px;
+  padding:1px 5px;
+  line-height:1.35;
+}
+.master-slogan{
+  margin:0 0 5px;
+  font-size:11.5px;font-weight:700;line-height:1.45;
+  color:#6A532B;
+  letter-spacing:-.01em;
+}
+.master-quote{
+  margin:0;
+  font-family:var(--serif);
+  font-size:12.5px;line-height:1.58;
+  color:#3D362C;
+  letter-spacing:-.01em;
+}
+.doc-master-note{
+  display:flex;align-items:center;gap:9px;
+  margin:2px 0 12px;
+  padding:8px 10px;
+  background:#F6EFE1;
+  border:1px solid #DFD2BA;
+  border-left:2.5px solid #9A7B3E;
+  border-radius:2px;
+}
+.doc-master-note img{
+  flex:none;
+  width:34px;height:34px;
+  border-radius:50%;
+  object-fit:cover;
+  object-position:center 18%;
+  border:1px solid #B6A182;
+}
+.doc-master-note p{
+  margin:0;
+  font-family:var(--serif);
+  font-size:12px;line-height:1.5;
+  color:#3E372D;
+}
+.foot-disclaimer{
+  margin:12px auto 0;
+  max-width:350px;
+  font-size:10.5px;line-height:1.58;
+  color:#7A7265;
+  letter-spacing:-.01em;
+}
 
 /* ============================================================
    차별점 3줄 카드
@@ -881,6 +969,20 @@ a.next-link:active{transform:translateY(1px);}
         <li><b>공포</b> 조성 없음</li>
         <li><b>처방</b>은 생활 속에서</li>
       </ul>
+
+      <figure class="master-card" aria-label="최만석 선생 소개">
+        <div class="master-portrait">
+          <img src="choi-manseok.jpg" alt="최만석 선생 세피아 초상" width="520" height="693">
+        </div>
+        <figcaption class="master-body">
+          <div class="master-head">
+            <span class="master-name">최만석 선생</span>
+            <span class="master-badge">창작 페르소나</span>
+          </div>
+          <p class="master-slogan">10대째 사람의 그릇과 때를 읽는 비법만 공부한 사주해독실</p>
+          <p class="master-quote">“어이구, 잘 왔네. 자네 여덟 글자, 겁먹을 것 하나 없네. 타고난 줄과 올해 들어올 때만 차분히 짚어 주지.”</p>
+        </figcaption>
+      </figure>
     </section>
 
     <!-- ================= 핵심 차별점 3줄 ================= -->
@@ -1097,6 +1199,11 @@ a.next-link:active{transform:translateY(1px);}
           <div class="stamp" role="img" aria-label="브랜드 붉은 도장"><span data-brand-seal data-len="5">사주해독실</span></div>
         </div>
 
+        <div class="doc-master-note">
+          <img src="choi-manseok.jpg" alt="최만석 선생" width="34" height="34">
+          <p>자네 여덟 글자를 펼쳐 보았네. 먼저 기둥 넷의 결부터 천천히 살펴보게.</p>
+        </div>
+
         <p class="doc-pillars-line" id="pillarsLine">을해년 · 신사월 · 병오일 · 계사시</p>
 
         <div class="pillars" id="pillars" role="group" aria-label="사주 사기둥">
@@ -1262,6 +1369,7 @@ a.next-link:active{transform:translateY(1px);}
     <p class="foot-brand"><span data-brand>사주해독실</span> · 사주 공수서</p>
     <p class="foot-line">여덟 글자를 풀어 읽고(解讀), 낀 액운을 비워 냅니다(解毒).<br>입력하신 생년월일시는 기기 안에서만 계산되며 서버로 전송·저장되지 않습니다.</p>
     <p class="foot-link"><a href="https://www.postype.com/@sajuhaedok" target="_blank" rel="noopener noreferrer">포스타입 채널 @sajuhaedok 바로가기 →</a></p>
+    <p class="foot-disclaimer">※ 본 사이트의 인물 '최만석 선생'과 10대째 가문 서사는 전통 명리·철학을 쉽게 풀기 위한 창작 페르소나입니다. 풀이는 예언·의료·투자 보장이 아니며, 자기 이해와 현실 정리의 실마리입니다.</p>
   </footer>
 
 </div>
